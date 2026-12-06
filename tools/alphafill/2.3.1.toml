@@ -11,8 +11,8 @@ license = "BSD-2-Clause"
 
 [tool.image]
 backend = "docker"
-reference = "quay.io/biocontainers/alphafill:2.3.1--h22e0808_0"
-digest = "sha256:10edd9704fb192ab910493717e3d3369c500f9a3b316fb2d835037f3de4d12d4"
+reference = "quay.io/biocontainers/alphafill:2.3.1--h22e0808_1-amd64"
+digest = "sha256:87924f77769cc3e483111737ace61cc3de1f4e5bb9ed55d87ee91e65c84027a9"
 
 [tool.hardware]
 # TODO: update if this tool has known hardware requirements
